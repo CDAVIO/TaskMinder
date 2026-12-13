@@ -14,7 +14,8 @@ Website: https://taskminder.cdav.io
 - **Reminders.** Pick a date and time. Snooze by 10 minutes.
 - **Timers.** Drag a slider to any length from 1 minute to 3 hours. Run several at once. Pause, restart or add time.
 - **Full-screen notifications.** When a timer ends or a reminder is due, one clear message covers the screen until you answer: Restart, Snooze or Done. Choose the sound, or turn either off.
-- **Apple Reminders sync.** Optional. New reminders are also added to Apple Reminders, so they reach your iPhone, iPad and Apple Watch.
+- **iPhone and Apple Watch, no extra app.** Optional. With Sync with Reminders on, the reminders and timers you start are added to Apple Reminders, so your iPhone, iPad and Apple Watch alert you too.
+- **Focus mode.** One task, one timer: name it, watch the ring, answer the alert.
 - **Desktop widget.** A glass bar that floats above your windows. Start and control timers without opening the app. Drag it anywhere.
 - **Menu bar.** The nearest timer is always visible. Click for a quick panel.
 
@@ -34,7 +35,7 @@ Direct download
 
 Allow notifications when asked, so reminders and finished timers can alert you.
 
-Requires macOS 14 or later on Apple silicon.
+Requires macOS 14 or later. One download works on Apple silicon and Intel Macs.
 
 ## Settings
 
@@ -42,7 +43,8 @@ Open TaskMinder, click the gear and choose Notifications.
 
 - **Full-screen notification** shows or hides the full-screen message.
 - **Play a sound** and **Sound** set the alert sound.
-- **Sync with Reminders** adds each new reminder to Apple Reminders. macOS asks once for access.
+- **Sync with Reminders** adds each new reminder and each timer you start to Apple Reminders. macOS asks once for access. If Apple Reminders has no list yet, TaskMinder creates one named TaskMinder.
+- **Send test** sends a reminder due in one minute, to check that it reaches your iPhone and Apple Watch.
 
 ## Shortcuts
 

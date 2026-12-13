@@ -9,7 +9,7 @@ DEST="/Applications"
 fail() { echo "TaskMinder was not installed: $1" >&2; exit 1; }
 
 [ "$(uname -s)" = "Darwin" ] || fail "it runs on macOS only."
-[ "$(uname -m)" = "arm64" ] || fail "it needs a Mac with Apple silicon."
+case "$(uname -m)" in arm64|x86_64) ;; *) fail "this Mac is not supported." ;; esac
 MAJOR="$(sw_vers -productVersion | cut -d. -f1)"
 [ "$MAJOR" -ge 14 ] || fail "it needs macOS 14 or later."
 [ -w "$DEST" ] || fail "this account cannot write to $DEST."
